@@ -1,5 +1,7 @@
 # PeerLink
 
+![PeerLink banner](peerlink-banner.png)
+
 房间代码 P2P 多人联机模组的可公开审计源码存档与发布仓库。
 
 - 源码仓库：<https://github.com/xiaopingzai/peerlink-mc>
