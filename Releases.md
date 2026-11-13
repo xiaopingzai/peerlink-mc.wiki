@@ -38,4 +38,4 @@
 
 应用端独立 Release 在另一个仓库：<https://github.com/xiaopingzai/peerlink-app/releases/tag/1.0.2>（UI / CLI 双版本，含 Windows 32 位目标）。
 
-Windows 7 32 位另有旧版 CLI：<https://github.com/xiaopingzai/peerlink-app/releases/tag/legacy-win7-1.0.2>，由 `legacy/win7-cli` 分支用 Go 1.20.14（最后一个支持 Win7 的工具链大版本）编译；UI 版不支持 Win7（WebView2 Runtime 109 之后放弃 Win7）。
+Windows 7 32 位旧版产物：<https://github.com/xiaopingzai/peerlink-app/releases/tag/legacy-win7-1.0.2>，由 `legacy/win7-cli` 分支用 Go 1.20.14（最后一个支持 Win7 的工具链大版本）编译，含 CLI 与旧栈 GUI（Wails v2.6.0 / go-webview2 v1.0.10）。GUI 必须预装 WebView2 Runtime 109（最后一个支持 Win7 的运行时，110 及以上已放弃 Win7），旧栈不支持文件拖放；两个旧版产物均未在真实 Win7 机器上实机运行。
