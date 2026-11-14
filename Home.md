@@ -6,6 +6,7 @@
 
 - 源码仓库：<https://github.com/xiaopingzai/peerlink-mc>
 - 桌面应用端：<https://github.com/xiaopingzai/peerlink-app>
+- 官网：<https://xpz.fwh.is/peerlink-website/index.php>
 - Modrinth 主页：<https://modrinth.com/user/xiaopingzai>
 
 ## 这个项目是什么
