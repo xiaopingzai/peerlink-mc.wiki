@@ -35,4 +35,4 @@
 ## 品牌注意
 
 - 对外显示名使用 **PeerLink**，仓库 slug 为 `peerlink-mc`。
-- 仓库内代码包名 / 类名仍沿用 `icu.wuhui.voxlink`；`icon.png` 取自原始 jar，公开发布前建议替换为自有图标，避免品牌混淆。
+- 仓库内代码包名 / 类名仍沿用 `icu.wuhui.voxlink`；项目图标已替换为 PeerLink 自有 WiFi 信号标记（含 PeerLink 文字版），不再使用原始 jar 图标。
